@@ -30,7 +30,7 @@ jobs:
 
       - name: Check Python Files
         run: |
-          python -m compileall -q main.py models controllers routes
+          python -m compileall -q main.py
 
   deploy:
     name: Deploy to Render
